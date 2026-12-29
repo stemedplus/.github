@@ -22,6 +22,13 @@ information.
 
 A maintainer will review it before it is merged.
 
+## Logos and icons
+
+Every new logo or icon, for STEMEd+ Commons, a board, or HuMeta, also goes in
+[stemedplus/brand](https://github.com/stemedplus/brand), in the same pull request as the page that
+first uses it or right after. Follow "Adding a new icon" in that repository's README. Sites copy
+icons from there, so it stays the one place to find and update them.
+
 ## What a listing can contain
 
 * **Public information only.** Every listing must come from a public source, such as an official
